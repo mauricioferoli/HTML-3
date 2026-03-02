@@ -1,0 +1,25 @@
+@import url(./mobile.css) screen and (max-width:575px) and (orientation: portrait); 
+
+/*STYLES MOBILE*/
+h1{
+    color: red;
+}
+/*STYLES TABLET*/
+    /*HORIZONTAL*/
+@media (min-device-width: 600px) and (orientation: landscape){
+    h1{
+        color: blue;
+    }
+}
+    /*VERTICAL*/
+@media (min-device-width: 600px) and (orientation: portrait){
+    h1{
+        color: blue;
+    }
+}
+/*STYLES MAS GRANDE*/
+@media (min-device-width: 1024px){
+    h1{
+        color: yellow;
+    }
+}
