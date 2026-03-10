@@ -1,0 +1,70 @@
+body{
+    margin: 0;
+    display: grid;
+    grid-template-areas: 
+    "header header header"
+    "bannerVideo bannerVideo bannerVideo"
+    "gray1 gray1 gray1"
+    "parallax parallax parallax"
+    "gray2 gray2 gray2"
+    "footer footer footer"
+    ;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;    
+}
+header{
+    grid-area: header;    
+    position: absolute;
+    top: 0;
+    z-index: 100;
+    width: 100vw;
+    background: #6e6c6cbf;
+    height: 15vh;
+}
+#bannerVideo{
+    grid-area: bannerVideo;
+    background: #6e6c6cbf;
+    height: 60vh;
+}
+body .gray:nth-child(3){
+    grid-area: gray1;
+    background: #6e6c6cbf;
+    height: 30vh; 
+}
+.parallax{
+    grid-area: parallax;
+    background: url() no-repeat center top fixed;
+    background-size: cover;
+    height: 100vh;
+}
+body .gray:nth-child(5){
+    grid-area: gray2;
+    background: #6e6c6cbf;
+    height: 40vh; 
+}
+footer{
+    grid-area: footer;
+    background: #6e6c6cbf;
+    height: 60vh;     
+}
+.gray{
+    position: relative;
+    & div:first-child{
+        background-image: url();
+        background-size: cover;
+        background-position: center;
+        position: absolute;
+        bottom: 0;
+        width: 100vw;
+        height: 200px;
+    }
+    & div:last-child{
+        background-image: url();
+        background-size: cover;
+        background-position: center;
+        position: absolute;
+        bottom: 0;
+        width: 100vw;
+        height: 200px;
+    }
+}
